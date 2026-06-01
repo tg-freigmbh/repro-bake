@@ -1,0 +1,7 @@
+{
+  "name": "beta",
+  "version": "1.0.0",
+  "scripts": {
+    "prod-build": "node src/build.js"
+  }
+}
